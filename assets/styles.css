@@ -369,12 +369,13 @@ body{overflow-x:clip}
 img{max-width:100%}
 .wrap{padding-left:clamp(16px,4vw,24px);padding-right:clamp(16px,4vw,24px)}
 
-.header-inner{gap:clamp(14px,2.5vw,28px);min-height:clamp(60px,8vw,72px)}
+.site-header .wrap{max-width:1280px}
+.header-inner{gap:clamp(14px,2vw,24px);min-height:clamp(60px,8vw,72px)}
 .brand{flex:none;min-width:0;gap:clamp(9px,1.4vw,12px)}
 .brand-mark{width:clamp(38px,5vw,44px);height:clamp(38px,5vw,44px);border-radius:clamp(10px,1.4vw,12px);overflow:hidden}
 .brand-mark img{width:82%;height:82%;object-fit:contain}
-.brand-name{font-size:clamp(20px,2.2vw,24px);line-height:1;white-space:nowrap}
-.site-nav{flex-wrap:nowrap;gap:clamp(16px,2vw,28px)}
+.brand-name{font-size:clamp(20px,2vw,23px);line-height:1;white-space:nowrap}
+.site-nav{flex-wrap:nowrap;gap:clamp(14px,1.6vw,22px)}
 .site-nav a{white-space:nowrap;font-size:clamp(14.5px,1.35vw,15.5px);line-height:1.2}
 .site-nav a.btn{font-size:clamp(14.5px,1.35vw,15px);padding:9px clamp(14px,1.6vw,18px)}
 .nav-toggle{flex:none;min-width:44px;min-height:44px}
@@ -388,7 +389,7 @@ h2{font-size:clamp(28px,4.2vw,44px)}
 .kpi strong{font-size:clamp(34px,4.4vw,42px)}
 
 /* Hamburger menu before the nine-item nav can squeeze */
-@media(max-width:1100px){
+@media(max-width:1180px){
   .nav-toggle{display:block}
   .site-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - 64px);overflow-y:auto;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:10px clamp(16px,4vw,24px) 22px;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 24px 40px -24px rgba(6,22,38,.65)}
   .site-nav.open{display:flex}

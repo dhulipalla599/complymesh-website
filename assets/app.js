@@ -211,7 +211,7 @@
       }
     });
     /* Reset the menu when the viewport crosses back to desktop nav */
-    var desktopNav = window.matchMedia('(min-width: 1101px)');
+    var desktopNav = window.matchMedia('(min-width: 1181px)');
     var closeOnDesktop = function (e) {
       if (e.matches) {
         nav.classList.remove('open');
