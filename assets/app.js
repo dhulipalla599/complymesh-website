@@ -210,6 +210,16 @@
         toggle.setAttribute('aria-expanded', 'false');
       }
     });
+    /* Reset the menu when the viewport crosses back to desktop nav */
+    var desktopNav = window.matchMedia('(min-width: 1101px)');
+    var closeOnDesktop = function (e) {
+      if (e.matches) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    };
+    if (desktopNav.addEventListener) desktopNav.addEventListener('change', closeOnDesktop);
+    else if (desktopNav.addListener) desktopNav.addListener(closeOnDesktop);
   }
 
   /* Scroll reveal, respecting reduced motion */

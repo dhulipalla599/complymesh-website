@@ -360,16 +360,47 @@ h2{letter-spacing:-.035em}
   .bar-track i{width:var(--w)}
 }
 
-/* Keep the expanded nav on one line at laptop widths */
-.site-nav{flex-wrap:nowrap}
-.site-nav a{white-space:nowrap}
-@media(max-width:1180px){
-  .site-nav{gap:18px}
-  .site-nav a{font-size:14.5px}
-  .brand-name{font-size:22px}
+/* ===== Responsive header + fluid type =====
+   The nav has nine items, so it switches to the hamburger menu well
+   before it would have to shrink or squeeze. Type scales with clamp()
+   between readable floors and the desktop sizes, never below them. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img{max-width:100%}
+.wrap{padding-left:clamp(16px,4vw,24px);padding-right:clamp(16px,4vw,24px)}
+
+.header-inner{gap:clamp(14px,2.5vw,28px);min-height:clamp(60px,8vw,72px)}
+.brand{flex:none;min-width:0;gap:clamp(9px,1.4vw,12px)}
+.brand-mark{width:clamp(38px,5vw,44px);height:clamp(38px,5vw,44px);border-radius:clamp(10px,1.4vw,12px);overflow:hidden}
+.brand-mark img{width:82%;height:82%;object-fit:contain}
+.brand-name{font-size:clamp(20px,2.2vw,24px);line-height:1;white-space:nowrap}
+.site-nav{flex-wrap:nowrap;gap:clamp(16px,2vw,28px)}
+.site-nav a{white-space:nowrap;font-size:clamp(14.5px,1.35vw,15.5px);line-height:1.2}
+.site-nav a.btn{font-size:clamp(14.5px,1.35vw,15px);padding:9px clamp(14px,1.6vw,18px)}
+.nav-toggle{flex:none;min-width:44px;min-height:44px}
+
+/* Fluid type across the page, with readable floors on small screens */
+.hero h1{font-size:clamp(34px,5.2vw,60px)}
+h2{font-size:clamp(28px,4.2vw,44px)}
+.hero-sub{font-size:clamp(17px,2vw,19.5px)}
+.lead{font-size:clamp(16.5px,1.9vw,18.5px)}
+.badge{font-size:clamp(12.5px,1.5vw,13.5px);line-height:1.45}
+.kpi strong{font-size:clamp(34px,4.4vw,42px)}
+
+/* Hamburger menu before the nine-item nav can squeeze */
+@media(max-width:1100px){
+  .nav-toggle{display:block}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;max-height:calc(100dvh - 64px);overflow-y:auto;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:10px clamp(16px,4vw,24px) 22px;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:0 24px 40px -24px rgba(6,22,38,.65)}
+  .site-nav.open{display:flex}
+  .site-nav a{font-size:16px;padding:14px 2px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .site-nav a.btn{margin-top:16px;border-bottom:none;padding:13px 20px;font-size:16px}
 }
-@media(max-width:1020px){
-  .site-nav{gap:14px}
-  .site-nav a{font-size:13.5px}
-  .site-nav a.btn{padding:8px 14px}
+@media(max-width:480px){
+  .brand-name{font-size:20px}
+  .hero{padding:48px 0 44px}
+  .hero h1{font-size:clamp(32px,9.5vw,38px)}
+  .badge{border-radius:16px}
+  .btn-large{padding:15px 22px;font-size:16px}
+  .window-url{display:none}
+  .window-shield{margin-left:auto}
 }
