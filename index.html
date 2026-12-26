@@ -16,7 +16,7 @@
 <meta name="twitter:image" content="https://dhulipalla599.github.io/complymesh-website/assets/og-image.png">
 <meta name="twitter:title" content="ComplyMesh | Runtime AI Compliance Enforcement">
 <meta name="twitter:description" content="Enforce AI policy before sensitive data leaves. Block malicious links. Prove it with hash-chained audit evidence.">
-<meta name="theme-color" content="#060d1f">
+<meta name="theme-color" content="#07182b">
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="256x256">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/styles.css">
@@ -38,6 +38,8 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="#why">Why now</a>
+      <a href="#threats">Threat data</a>
+      <a href="#validations">Validations</a>
       <a href="#demo">Live demo</a>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
@@ -113,7 +115,7 @@
         <li><strong>Browser + gateway</strong><span>One policy, two enforcement surfaces</span></li>
         <li><strong>Hash-chained audit</strong><span>Every decision, tamper-evident</span></li>
         <li><strong>Local-first</strong><span>No external URL lookups, data stays put</span></li>
-        <li><strong>IEEE proposal #5462</strong><span>Connected research, honestly pre-pilot</span></li>
+        <li><strong>Country validation packs</strong><span>US HIPAA · EU AI Act · India financial</span></li>
       </ul>
     </div>
   </section>
@@ -123,7 +125,7 @@
     <div class="wrap">
       <p class="eyebrow reveal">Why security awareness, why now</p>
       <h2 class="reveal" id="why-title">Policies in PDFs do not stop prompts.<br>And AI answers can carry the phish.</h2>
-      <p class="lead reveal">Employees paste sensitive data into AI tools before compliance ever sees it. AI responses, pasted documents, and shared chats hand back links nobody vetted. Acceptable-use policies describe what should happen; neither they nor after-the-fact training prove what actually happened at runtime. Regulators are starting to ask: North Carolina DOI Bulletin 24-B-19, for example, expects carriers to maintain a written AI Systems Program and produce evidence for third-party AI.</p>
+      <p class="lead reveal">Employees paste sensitive data into AI tools before compliance ever sees it. AI responses, pasted documents, and shared chats hand back links nobody vetted. Acceptable-use policies describe what should happen; neither they nor after-the-fact training prove what actually happened at runtime. Regulators and customers are starting to ask for evidence: which AI services were used, which policy applied, what was stopped, and who approved an exception.</p>
 
       <div class="scenario-grid">
         <article class="scenario reveal">
@@ -164,12 +166,105 @@
     </div>
   </section>
 
+  <!-- ============ THREAT DATA ============ -->
+  <section class="section stats-section" id="threats" aria-labelledby="threats-title">
+    <div class="wrap">
+      <p class="eyebrow reveal">Recent cyber-attack data</p>
+      <h2 class="reveal" id="threats-title">The attack surface moved to people, prompts, and links.</h2>
+      <p class="lead reveal">The latest industry data points the same way: phishing volume is climbing again, most breaches still involve a human action, and AI is making impersonation cheaper and faster. That is exactly the moment ComplyMesh is built for.</p>
+
+      <div class="kpi-grid">
+        <article class="kpi reveal"><strong>1.24M</strong><span>phishing attacks observed in Q3 2026 alone</span><small>APWG, Q3 2026</small></article>
+        <article class="kpi reveal"><strong>62%</strong><span>of breaches involved the human element</span><small>Verizon DBIR 2026</small></article>
+        <article class="kpi reveal"><strong>$4.99M</strong><span>global average cost of a data breach</span><small>IBM Cost of a Data Breach 2026</small></article>
+        <article class="kpi reveal"><strong>+56%</strong><span>increase in AI-driven attacks year over year</span><small>IBM Cost of a Data Breach 2026</small></article>
+      </div>
+
+      <div class="chart-grid">
+        <figure class="chart-card reveal" aria-labelledby="apwg-chart-title">
+          <figcaption><h3 id="apwg-chart-title">Phishing attacks are rising again</h3><p>Unique phishing attacks observed per quarter</p></figcaption>
+          <div class="bar-chart" role="img" aria-label="Bar chart: phishing attacks rose from 853,244 in Q4 2025 to 971,181 in Q1 2026, 1,069,681 in Q2 2026, and 1,241,471 in Q3 2026.">
+            <div class="bar-row"><span>Q4 2025</span><div class="bar-track"><i style="--w:69%"></i></div><strong>853k</strong></div>
+            <div class="bar-row"><span>Q1 2026</span><div class="bar-track"><i style="--w:78%"></i></div><strong>971k</strong></div>
+            <div class="bar-row"><span>Q2 2026</span><div class="bar-track"><i style="--w:86%"></i></div><strong>1.07M</strong></div>
+            <div class="bar-row bar-row-hot"><span>Q3 2026</span><div class="bar-track"><i style="--w:100%"></i></div><strong>1.24M</strong></div>
+          </div>
+          <p class="chart-note">Q3 2026 was APWG’s highest quarterly total in more than two years; August 2026 alone saw 448,527 attacks.</p>
+        </figure>
+
+        <figure class="chart-card reveal" aria-labelledby="dbir-chart-title">
+          <figcaption><h3 id="dbir-chart-title">How breaches start</h3><p>Share of breaches by initial access vector, 2026</p></figcaption>
+          <div class="bar-chart" role="img" aria-label="Bar chart: vulnerability exploitation 31 percent, phishing 16 percent, credential abuse 13 percent, and pretexting 6 percent of breaches.">
+            <div class="bar-row"><span>Vuln. exploit</span><div class="bar-track"><i style="--w:100%"></i></div><strong>31%</strong></div>
+            <div class="bar-row bar-row-hot"><span>Phishing</span><div class="bar-track"><i style="--w:52%"></i></div><strong>16%</strong></div>
+            <div class="bar-row"><span>Credential abuse</span><div class="bar-track"><i style="--w:42%"></i></div><strong>13%</strong></div>
+            <div class="bar-row"><span>Pretexting</span><div class="bar-track"><i style="--w:19%"></i></div><strong>6%</strong></div>
+          </div>
+          <div class="donut-wrap">
+            <div class="donut" role="img" aria-label="Donut chart showing 62 percent of breaches involved the human element"><strong>62%</strong></div>
+            <p><strong>Human element</strong><br>present in nearly two of three breaches. Training alone is not a control; the warning has to arrive at the click and the prompt.</p>
+          </div>
+        </figure>
+      </div>
+
+      <p class="source-line reveal">Sources: <a href="https://docs.apwg.org/reports/apwg_trends_report_q3_2026.pdf" rel="noopener">APWG Phishing Activity Trends, Q3 2026</a> · <a href="https://www.verizon.com/business/resources/Tc1/reports/2026-dbir-data-breach-investigations-report.pdf" rel="noopener">Verizon DBIR 2026</a> · <a href="https://www.ibm.com/think/x-force/2026-cost-of-a-data-breach-ai-adversaries-enterprise-risk" rel="noopener">IBM Cost of a Data Breach 2026</a>. IBM also found AI-driven breaches added about $1M per breach on average.</p>
+    </div>
+  </section>
+
+  <!-- ============ COUNTRY VALIDATIONS ============ -->
+  <section class="section section-tint" id="validations" aria-labelledby="validations-title">
+    <div class="wrap">
+      <p class="eyebrow reveal">Country-specific validations, enabled</p>
+      <h2 class="reveal" id="validations-title">One core. Local rules switched on per team.</h2>
+      <p class="lead reveal">ComplyMesh ships validation packs that tighten the base policy for a jurisdiction or sector. In the gateway, a pack is enabled per API key; an unknown pack name is a hard error, never a silent fallback. Packs can only tighten rules, not weaken them.</p>
+
+      <div class="pack-grid">
+        <article class="pack reveal">
+          <div class="pack-head"><span class="pack-region">United States</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
+          <h3>HIPAA healthcare pack</h3>
+          <p>For teams handling protected health information in AI workflows.</p>
+          <ul class="check-list">
+            <li>Health data redacted, never forwarded in the clear</li>
+            <li>Medical record numbers blocked</li>
+            <li>PHI terms such as diagnosis and discharge summary redacted</li>
+          </ul>
+          <div class="pack-tags"><span>HIPAA</span><span>PHI</span><span>MRN block</span></div>
+        </article>
+
+        <article class="pack reveal">
+          <div class="pack-head"><span class="pack-region">European Union</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
+          <h3>EU AI Act pack</h3>
+          <p>For high-risk AI use where biometric and workplace screening content needs a hard stop.</p>
+          <ul class="check-list">
+            <li>Biometric identification content blocked</li>
+            <li>Employment screening and worker monitoring warned</li>
+            <li>Personal data warned by default</li>
+          </ul>
+          <div class="pack-tags"><span>EU AI Act</span><span>GDPR-aware</span><span>Biometric block</span></div>
+        </article>
+
+        <article class="pack reveal">
+          <div class="pack-head"><span class="pack-region">India</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
+          <h3>Financial-services pack</h3>
+          <p>For regulated financial workflows aligned to Indian market expectations.</p>
+          <ul class="check-list">
+            <li>Financial data redacted before it reaches a provider</li>
+            <li>IBAN and bank-account identifiers blocked</li>
+            <li>Card security codes blocked</li>
+          </ul>
+          <div class="pack-tags"><span>RBI</span><span>SEBI</span><span>PCI DSS</span></div>
+        </article>
+      </div>
+      <p class="pack-note reveal">Need another country or sector? The same pack mechanism encodes your regulatory scope as a custom module, with the same audit evidence for every decision.</p>
+    </div>
+  </section>
+
   <!-- ============ DEMO ============ -->
   <section class="section section-dark" id="demo" aria-labelledby="demo-title">
     <div class="wrap">
       <p class="eyebrow eyebrow-light reveal">Try it, safely</p>
-      <h2 class="reveal" id="demo-title">Check a link the way ComplyMesh would.</h2>
-      <p class="lead lead-light reveal">Pick an example or paste your own URL. The check runs entirely in your browser: nothing is sent anywhere, and the link is never opened. This is a simplified demo of the heuristic approach, not a guarantee that every malicious link is caught.</p>
+      <h2 class="reveal" id="demo-title">Try the enforcement moment, live.</h2>
+      <p class="lead lead-light reveal">Pick a scenario, switch the country validation pack, and see the verdict, risk score, reasons, and audit entry ComplyMesh would produce. Everything runs locally in your browser: nothing is sent anywhere and no link is opened. Simplified demo, not a guarantee that every malicious link is caught.</p>
 
       <div class="demo-grid">
         <div class="demo-card reveal">
@@ -179,6 +274,8 @@
             <button type="button" class="preset" data-url="https://paypa1-secure-login.example.xyz/verify">paypa1-secure-login…</button>
             <button type="button" class="preset" data-url="https://github.com/login">github.com/login</button>
             <button type="button" class="preset" data-url="https://bit.ly/3xAmple">bit.ly short link</button>
+            <button type="button" class="preset" data-url="http://185.220.10.4/login">raw IP login</button>
+            <button type="button" class="preset" data-url="https://secure-update.example.com/invoice.pdf.exe">invoice.pdf.exe</button>
           </div>
           <label class="demo-label" for="url-input">Or paste a URL to assess</label>
           <div class="demo-input-row">
@@ -192,12 +289,26 @@
         </div>
 
         <div class="demo-card reveal">
-          <h3>Prompt scan, synthetic only</h3>
-          <p class="demo-copy">A miniature of the prompt scanner. It looks for synthetic sensitive patterns locally. Please do not paste real personal data.</p>
+          <h3>Prompt scan with country validations</h3>
+          <p class="demo-copy">Choose a validation pack, then scan a synthetic prompt. The enabled rules change with the pack, exactly as a gateway key would apply them. Please do not paste real personal data.</p>
+          <label class="demo-label" for="pack-select">Validation pack</label>
+          <select id="pack-select" class="demo-select">
+            <option value="us" selected>United States · HIPAA healthcare</option>
+            <option value="eu">European Union · EU AI Act</option>
+            <option value="in">India · Financial services (RBI / SEBI)</option>
+            <option value="base">Base policy only</option>
+          </select>
+          <ul class="enabled-rules" id="enabled-rules" aria-label="Enabled validations"></ul>
+          <div class="preset-row" role="group" aria-label="Example prompts">
+            <button type="button" class="preset prompt-preset" data-pack="us">US: patient record</button>
+            <button type="button" class="preset prompt-preset" data-pack="eu">EU: biometric screening</button>
+            <button type="button" class="preset prompt-preset" data-pack="in">India: bank transfer</button>
+          </div>
           <label class="demo-label" for="prompt-input">Synthetic prompt</label>
-          <textarea id="prompt-input" rows="4" spellcheck="false">Summarize the claim for member SSN 123-45-6789, card 4242 4242 4242 4242, email jane.doe@example.com</textarea>
+          <textarea id="prompt-input" rows="4" spellcheck="false">Summarize the discharge summary for patient MRN: ABC123456, diagnosis diabetes, email jane.doe@example.com</textarea>
           <div class="demo-input-row">
             <button type="button" class="btn btn-primary" id="prompt-check">Scan prompt</button>
+            <button type="button" class="btn btn-ghost" id="demo-reset">Reset demo</button>
           </div>
           <div class="verdict" id="prompt-verdict" aria-live="polite">
             <p class="verdict-empty">Scan the synthetic prompt to see what would be blocked, warned on, or redacted.</p>
@@ -236,8 +347,9 @@
 
         <article class="feature reveal">
           <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg></div>
-          <h3>Policy as code, custom modules</h3>
-          <p>Your AI acceptable-use and data-handling policies become versioned enforcement modules, scoped to your regulatory obligations, not a generic checklist.</p>
+          <h3>Policy as code, country packs</h3>
+          <p>Your AI acceptable-use and data-handling policies become versioned enforcement modules. US HIPAA, EU AI Act, and India financial packs are enabled per team and can only tighten the base policy.</p>
+          <ul class="tag-list"><li>HIPAA</li><li>EU AI Act</li><li>RBI / SEBI</li><li>Custom modules</li></ul>
         </article>
 
         <article class="feature reveal">
@@ -394,6 +506,10 @@
           <p>No, and be wary of anyone who promises that. Detection is explainable heuristics plus your configurable block and allow lists. A clean-looking phishing domain or a compromised legitimate site can still pass, which is why warnings, overrides, and evidence matter.</p>
         </details>
         <details>
+          <summary>Which country-specific validations are enabled?</summary>
+          <p>The gateway ships three packs today: a US HIPAA healthcare pack, an EU AI Act pack, and an India financial-services pack aligned to RBI and SEBI expectations. A pack is enabled per API key and can only tighten the base policy. Other jurisdictions are encoded as custom modules during the pilot.</p>
+        </details>
+        <details>
           <summary>What does the pilot cost?</summary>
           <p>Nothing. No fee, no purchase obligation, exit anytime, and your logs remain yours.</p>
         </details>
@@ -420,6 +536,10 @@
     </div>
     <nav aria-label="Footer">
       <a href="#why">Why now</a>
+      <a href="#threats">Threat data</a>
+      <a href="#validations">Validations</a>
+      <a href="#threats">Threat data</a>
+      <a href="#validations">Validations</a>
       <a href="#demo">Live demo</a>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>

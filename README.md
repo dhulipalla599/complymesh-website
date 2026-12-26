@@ -3,8 +3,11 @@
 Dedicated site for ComplyMesh outreach credibility, redesigned Dec 26, 2026:
 dark mesh hero with a crafted product visual (blocked sensitive prompt +
 malicious-link warning), a "why security awareness now" section with
-without/with scenario cards, a local-only interactive demo (malicious-link
-checker with safe preset examples plus a synthetic prompt scan), features and
+without/with scenario cards, recent cyber-attack statistics with sourced charts (APWG, Verizon DBIR,
+IBM), country-specific validation packs (US HIPAA, EU AI Act, India
+financial), a local-only interactive demo (malicious-link checker plus a
+synthetic prompt scan with selectable validation packs, risk score, and
+audit preview), features and
 the five agents, how-it-works with an architecture strip, the no-fee 90-day
 research pilot, founder, and an honest FAQ.
 
@@ -24,10 +27,12 @@ No-build static GitHub Pages site from `main` branch root:
   Everything runs locally in the browser; the demo never opens a link and
   makes no network calls. The link assessor is also `require()`-able in Node
   for testing.
-- `assets/favicon.svg` — inline-SVG logo mark
+- `assets/logo-mark.png` / `logo-lockup.png` — supplied ComplyMesh logo;
+  favicon, Apple touch icon, and Open Graph image are derived from it.
+  The site palette follows the logo: deep navy, teal, and green.
 
-No trackers, no external fonts, CDNs, or images. The only outbound links are
-to the founder's LinkedIn profile.
+No trackers, no external fonts, CDNs, or images. Outbound links are the
+founder's LinkedIn profile and the cited APWG / Verizon / IBM sources.
 
 ## Preview locally
 
