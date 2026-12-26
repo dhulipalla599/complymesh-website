@@ -359,3 +359,17 @@ h2{letter-spacing:-.035em}
 @media(prefers-reduced-motion:reduce){
   .bar-track i{width:var(--w)}
 }
+
+/* Keep the expanded nav on one line at laptop widths */
+.site-nav{flex-wrap:nowrap}
+.site-nav a{white-space:nowrap}
+@media(max-width:1180px){
+  .site-nav{gap:18px}
+  .site-nav a{font-size:14.5px}
+  .brand-name{font-size:22px}
+}
+@media(max-width:1020px){
+  .site-nav{gap:14px}
+  .site-nav a{font-size:13.5px}
+  .site-nav a.btn{padding:8px 14px}
+}
