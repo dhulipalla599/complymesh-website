@@ -573,9 +573,9 @@ a{text-underline-offset:3px}
   --console-graphite:#10151d; --console-panel:#171e29; --console-deep:#0b0f16;
   --console-rule:rgba(148,184,196,.28); --console-rule-2:rgba(148,184,196,.45);
   --console-amber:#f2b544; --console-amber-ink:#241a05;
-  --radius:10px; --radius-s:6px;
+  --radius:10px; --radius-s:6px; --console-paper:#f7f5ef; --console-line:rgba(16,42,56,.16); --console-teal:#5eead4;
 }
-body{background:#f7f5ef}
+body{background:var(--console-paper)}
 .site-header{background:var(--console-graphite);border-bottom:1px solid var(--console-rule);box-shadow:none}
 .hero{background:var(--console-graphite)}
 .hero-mesh{display:none}
@@ -590,13 +590,13 @@ body{background:#f7f5ef}
   border-radius:10px;box-shadow:none}
 .product-bar,.window-foot{border-color:var(--console-rule)}
 .scenario,.feature,.step,.pack,.chart-card,.agent,.faq details,.pilot-card{
-  border:1px solid rgba(16,42,56,.16);border-radius:10px;box-shadow:none}
+  border:1px solid var(--console-line);border-radius:10px;box-shadow:none}
 .scenario:hover,.feature:hover,.step:hover,.pack:hover,.chart-card:hover{box-shadow:none}
 .preset,.demo-select,.demo-input-row input,.demo-card textarea{border-radius:6px}
 .pill,.verdict-badge,.pack-on,.audit-chip,.window-shield{border-radius:4px}
 .tag-list li,.pack-tags span,.enabled-rules li{border-radius:4px}
-.stats-section{background:#f7f5ef}
+.stats-section{background:var(--console-paper)}
 .section-dark{background:var(--console-graphite)}
 .cta-band{background:var(--console-graphite);border-top:1px solid var(--console-rule)}
 .site-footer{background:var(--console-deep)}
-.kpi strong{color:#5eead4}
+.kpi strong{color:var(--console-teal)}
