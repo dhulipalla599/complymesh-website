@@ -280,7 +280,7 @@
       track.className = 'risk-track';
       var fill = document.createElement('div');
       fill.className = 'risk-fill';
-      fill.style.width = Math.min(100, Math.max(4, score)) + '%';
+      fill.style.transform = 'scaleX(' + (Math.min(100, Math.max(4, score)) / 100) + ')';
       track.appendChild(fill);
       meter.appendChild(meterHead);
       meter.appendChild(track);
