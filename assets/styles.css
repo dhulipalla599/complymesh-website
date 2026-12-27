@@ -1,4 +1,4 @@
-/* Hallmark · redesign: polish · genre: modern-minimal · brand: logo navy/teal/green kept · source: Nutlope/hallmark */
+/* Hallmark · redesign: polish · genre: modern-minimal · theme: Console (graphite/paper, dealt 3/3) · brand: logo navy/teal kept, amber = person, teal = instrument */
 /* waive 67: RBI, SEBI, PCI DSS are regulatory acronyms, kept as names */
 /* critique: eyebrows, tracked caps, gradient headline word, fake browser chrome and middle-dot meta removed; content and wiring kept */
 :root{
@@ -563,3 +563,40 @@ a{text-underline-offset:3px}
 /* Image-bearing tracks cannot blow out */
 .footer-grid{grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr) minmax(0,.9fr)}
 @media(max-width:760px){.footer-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== Hallmark theme: Console, adapted to the ComplyMesh brand =====
+   Graphite ground in lightness steps, hairline panels, no glow or shadow.
+   Amber means a person (the one primary action, a decision owed);
+   teal means an instrument (a reading, a verdict, the audit record).
+   System fonts kept: the site makes no external requests. */
+:root{
+  --console-graphite:#10151d; --console-panel:#171e29; --console-deep:#0b0f16;
+  --console-rule:rgba(148,184,196,.28); --console-rule-2:rgba(148,184,196,.45);
+  --console-amber:#f2b544; --console-amber-ink:#241a05;
+  --radius:10px; --radius-s:6px;
+}
+body{background:#f7f5ef}
+.site-header{background:var(--console-graphite);border-bottom:1px solid var(--console-rule);box-shadow:none}
+.hero{background:var(--console-graphite)}
+.hero-mesh{display:none}
+.badge{border:1px solid var(--console-rule-2);background:transparent;border-radius:6px}
+.btn{border-radius:6px;box-shadow:none}
+.btn-primary{background:var(--console-amber);color:var(--console-amber-ink)}
+.btn-primary:hover{background:var(--console-amber);filter:brightness(1.07);box-shadow:none}
+.btn-ghost{border:1px solid var(--console-rule-2);background:transparent}
+.btn-light{background:var(--console-amber);color:var(--console-amber-ink)}
+:focus-visible{outline-color:var(--console-amber)}
+.window,.demo-card,.kpi,.arch{background:var(--console-panel);border:1px solid var(--console-rule);
+  border-radius:10px;box-shadow:none}
+.product-bar,.window-foot{border-color:var(--console-rule)}
+.scenario,.feature,.step,.pack,.chart-card,.agent,.faq details,.pilot-card{
+  border:1px solid rgba(16,42,56,.16);border-radius:10px;box-shadow:none}
+.scenario:hover,.feature:hover,.step:hover,.pack:hover,.chart-card:hover{box-shadow:none}
+.preset,.demo-select,.demo-input-row input,.demo-card textarea{border-radius:6px}
+.pill,.verdict-badge,.pack-on,.audit-chip,.window-shield{border-radius:4px}
+.tag-list li,.pack-tags span,.enabled-rules li{border-radius:4px}
+.stats-section{background:#f7f5ef}
+.section-dark{background:var(--console-graphite)}
+.cta-band{background:var(--console-graphite);border-top:1px solid var(--console-rule)}
+.site-footer{background:var(--console-deep)}
+.kpi strong{color:#5eead4}
