@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo | ComplyMesh</title>
+<meta name="description" content="Try the ComplyMesh enforcement moment locally: malicious-link checker and prompt scan with country validation packs. Nothing is sent anywhere.">
+<link rel="canonical" href="https://dhulipalla599.github.io/complymesh-website/demo.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Live demo | ComplyMesh">
+<meta property="og:description" content="Try the ComplyMesh enforcement moment locally: malicious-link checker and prompt scan with country validation packs. Nothing is sent anywhere.">
+<meta property="og:url" content="https://dhulipalla599.github.io/complymesh-website/demo.html">
+<meta property="og:image" content="https://dhulipalla599.github.io/complymesh-website/assets/og-image.png">
+<meta property="og:image:alt" content="ComplyMesh logo: a shield formed by a connected mesh with a check mark">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#10151d">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="256x256">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/styles.css?v=20261228-1">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="ComplyMesh home">
+      <span class="brand-mark"><img src="assets/logo-mark.png" alt="" width="256" height="295"></span>
+      <span class="brand-name">comply<em>mesh</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="demo.html" aria-current="page" class="nav-active">Live demo</a>
+      <a href="pilot.html">Research pilot</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn btn-small btn-primary" href="pilot.html">Join the pilot</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <h1 id="page-title">Try the enforcement moment, live.</h1>
+      <p class="hero-sub">Runs locally in your browser. Nothing is sent anywhere and no link is opened. Simplified demo, not a guarantee.</p>
+    </div>
+  </section>
+  <section class="section section-dark" id="demo" aria-label="Interactive demo">
+    <div class="wrap">
+            
+      <div class="demo-grid">
+        <div class="demo-card reveal">
+          <h3>Malicious-link check</h3>
+          <div class="preset-row" role="group" aria-label="Example URLs">
+            <button type="button" class="preset" data-url="https://paypal.com@evil-example.test/login">paypal.com@evil-example.test</button>
+            <button type="button" class="preset" data-url="https://paypa1-secure-login.example.xyz/verify">paypa1-secure-login…</button>
+            <button type="button" class="preset" data-url="https://github.com/login">github.com/login</button>
+            <button type="button" class="preset" data-url="https://bit.ly/3xAmple">bit.ly short link</button>
+            <button type="button" class="preset" data-url="http://185.220.10.4/login">raw IP login</button>
+            <button type="button" class="preset" data-url="https://secure-update.example.com/invoice.pdf.exe">invoice.pdf.exe</button>
+          </div>
+          <label class="demo-label" for="url-input">Or paste a URL to assess</label>
+          <div class="demo-input-row">
+            <input id="url-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://example.com/login">
+            <button type="button" class="btn btn-primary" id="url-check">Check link</button>
+          </div>
+          <div class="verdict" id="url-verdict" aria-live="polite">
+            <p class="verdict-empty">Choose an example above to see an allow, warn, or block verdict with reasons.</p>
+          </div>
+          <noscript><p class="noscript-note">The interactive checker needs JavaScript. The examples above are the kinds of URLs ComplyMesh blocks, warns on, or allows, with reasons shown in the product.</p></noscript>
+        </div>
+
+        <div class="demo-card reveal">
+          <h3>Prompt scan with country validations</h3>
+          <p class="demo-copy">Choose a validation pack, then scan a synthetic prompt. The enabled rules change with the pack, exactly as a gateway key would apply them. Please do not paste real personal data.</p>
+          <label class="demo-label" for="pack-select">Validation pack</label>
+          <select id="pack-select" class="demo-select">
+            <option value="us" selected>United States, HIPAA healthcare</option>
+            <option value="eu">European Union, EU AI Act</option>
+            <option value="in">India, financial services (RBI / SEBI)</option>
+            <option value="base">Base policy only</option>
+          </select>
+          <ul class="enabled-rules" id="enabled-rules" aria-label="Enabled validations"></ul>
+          <div class="preset-row" role="group" aria-label="Example prompts">
+            <button type="button" class="preset prompt-preset" data-pack="us">US: patient record</button>
+            <button type="button" class="preset prompt-preset" data-pack="eu">EU: biometric screening</button>
+            <button type="button" class="preset prompt-preset" data-pack="in">India: bank transfer</button>
+          </div>
+          <label class="demo-label" for="prompt-input">Synthetic prompt</label>
+          <textarea id="prompt-input" rows="4" spellcheck="false">Summarize the discharge summary for patient MRN: ABC123456, diagnosis diabetes, email jane.doe@example.com</textarea>
+          <div class="demo-input-row">
+            <button type="button" class="btn btn-primary" id="prompt-check">Scan prompt</button>
+            <button type="button" class="btn btn-ghost" id="demo-reset">Reset demo</button>
+          </div>
+          <div class="verdict" id="prompt-verdict" aria-live="polite">
+            <p class="verdict-empty">Scan the synthetic prompt to see what would be blocked, warned on, or redacted.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="brand brand-footer">
+        <span class="brand-mark"><img src="assets/logo-mark.png" alt="" width="256" height="295"></span>
+        <span class="brand-name">comply<em>mesh</em></span>
+      </p>
+      <p>Runtime AI compliance enforcement and audit evidence. Research-stage and pre-pilot, with no customers yet.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="demo.html">Live demo</a>
+      <a href="pilot.html">Research pilot</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div>
+      <p>© <span id="year">2026</span> Venkata Sandeep Dhullipalla<br>Raleigh, NC</p>
+      <p><a href="https://www.linkedin.com/in/dhullipalla-sandeep" rel="noopener">LinkedIn</a></p>
+      <p class="footer-note">No trackers. The demo and videos run locally in your browser.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js?v=20261228-1" defer></script>
+</body>
+</html>

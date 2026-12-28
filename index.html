@@ -4,32 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ComplyMesh | Runtime AI Compliance Enforcement and Audit Evidence</title>
-<meta name="description" content="ComplyMesh encodes your AI policy as executable rules, enforces it in the browser and at an AI gateway before sensitive data reaches a provider, blocks malicious links with an explicit user override, and records every decision in a hash-chained audit log.">
+<meta name="description" content="ComplyMesh enforces AI policy in the browser and at a gateway, blocks malicious links, and records every decision in a hash-chained audit log. Pre-pilot, research stage.">
 <link rel="canonical" href="https://dhulipalla599.github.io/complymesh-website/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ComplyMesh | Your AI policy, enforced before sensitive data leaves">
-<meta property="og:description" content="Runtime AI compliance enforcement in the browser and at an AI gateway, malicious-link protection with an audited override, and hash-chained audit evidence. Pre-pilot, research stage.">
+<meta property="og:title" content="ComplyMesh | Runtime AI Compliance Enforcement and Audit Evidence">
+<meta property="og:description" content="ComplyMesh enforces AI policy in the browser and at a gateway, blocks malicious links, and records every decision in a hash-chained audit log. Pre-pilot, research stage.">
 <meta property="og:url" content="https://dhulipalla599.github.io/complymesh-website/">
 <meta property="og:image" content="https://dhulipalla599.github.io/complymesh-website/assets/og-image.png">
 <meta property="og:image:alt" content="ComplyMesh logo: a shield formed by a connected mesh with a check mark">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://dhulipalla599.github.io/complymesh-website/assets/og-image.png">
-<meta name="twitter:title" content="ComplyMesh | Runtime AI Compliance Enforcement">
-<meta name="twitter:description" content="Enforce AI policy before sensitive data leaves. Block malicious links. Prove it with hash-chained audit evidence.">
-<meta name="theme-color" content="#07182b">
+<meta name="theme-color" content="#10151d">
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="256x256">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261227-2">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ComplyMesh","applicationCategory":"SecurityApplication","operatingSystem":"Web browser, server","description":"Runtime AI compliance enforcement in the browser and at an AI gateway, with malicious-link protection and hash-chained audit evidence. Research stage, pre-pilot.","url":"https://dhulipalla599.github.io/complymesh-website/","author":{"@type":"Person","name":"Venkata Sandeep Dhullipalla"}}
-</script>
+<link rel="stylesheet" href="assets/styles.css?v=20261228-1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-header" id="top">
+<header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="ComplyMesh home">
+    <a class="brand" href="index.html" aria-label="ComplyMesh home">
       <span class="brand-mark"><img src="assets/logo-mark.png" alt="" width="256" height="295"></span>
       <span class="brand-name">comply<em>mesh</em></span>
     </a>
@@ -37,482 +31,110 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
-      <a href="#why">Why now</a>
-      <a href="#threats">Threat data</a>
-      <a href="#validations">Validations</a>
-      <a href="#demo">Live demo</a>
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#pilot">Research pilot</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-small btn-primary" href="#pilot">Join the pilot</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="demo.html">Live demo</a>
+      <a href="pilot.html">Research pilot</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn btn-small btn-primary" href="pilot.html">Join the pilot</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-  <!-- ============ HERO ============ -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-mesh" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="badge">Pre-pilot research stage, IEEE Innovation proposal #5462</p>
         <h1 id="hero-title">Your AI policy, enforced before sensitive data leaves.</h1>
-        <p class="hero-sub">ComplyMesh enforces your AI policy in the browser and at the gateway, blocks malicious links before they open, and records every decision in a hash-chained audit log.</p>
+        <p class="hero-sub">In the browser and at the gateway. Bad links blocked. Every decision recorded as evidence.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary btn-large" href="#pilot">Join the 90-day research pilot</a>
-          <a class="btn btn-ghost btn-large" href="#how">See how it works</a>
+          <a class="btn btn-primary btn-large" href="pilot.html">Join the 90-day research pilot</a>
+          <a class="btn btn-ghost btn-large" href="demo.html">Try the live demo</a>
         </div>
         <ul class="hero-points">
           <li>Allow, warn, block or redact, in the moment</li>
-          <li>Malicious links blocked, override explicit and audit-logged</li>
+          <li>Overrides explicit and audit-logged</li>
           <li>Evidence an examiner can actually read</li>
         </ul>
       </div>
-
-      <div class="product-visual" role="img" aria-label="Illustration of ComplyMesh blocking a sensitive prompt in an AI chat and warning about a malicious link, with an audit trail entry recorded.">
-        <div class="window" aria-hidden="true">
-          <div class="product-bar">
-            <span class="window-url">chat.example-ai.com</span>
-            <span class="window-shield">ComplyMesh on</span>
-          </div>
-          <div class="window-body">
-            <div class="chat-row">
-              <div class="avatar">E</div>
-              <div class="bubble bubble-user">
-                <p>Summarize this member record: SSN <span class="redact">•••-••-6789</span>, card <span class="redact">•••• 4242</span>…</p>
-              </div>
-            </div>
-            <div class="decision decision-block">
-              <div class="decision-head"><span class="pill pill-block">Blocked</span><strong>Sensitive data stopped before it left</strong></div>
-              <p>SSN and payment card detected. Policy <code>data-handling v3</code> blocks both to external AI services. Nothing was sent.</p>
-            </div>
-            <div class="chat-row">
-              <div class="avatar avatar-ai">AI</div>
-              <div class="bubble">
-                <p>Verify your account here: <span class="fake-link">paypa1-secure-login.example.xyz/verify</span></p>
-              </div>
-            </div>
-            <div class="decision decision-warn">
-              <div class="decision-head"><span class="pill pill-warn">Link blocked</span><strong>This link looks like a phishing impersonation</strong></div>
-              <p>It really goes to <code>paypa1-secure-login.example.xyz</code>, not PayPal. Lookalike brand, credential path, suspicious domain.</p>
-              <div class="decision-actions"><span class="mini-btn mini-btn-safe">Don’t open</span><span class="mini-btn mini-btn-force">Proceed anyway</span></div>
-              <p class="decision-note">Forcing it is allowed, deliberate, and written to the audit log.</p>
-            </div>
-          </div>
-          <div class="window-foot">
-            <span class="audit-chip">Audit #1042, hash-chained</span>
-            <span class="audit-hash">9f2c…a41b → 7d0e…c883</span>
-            <span class="audit-ok">Chain verified</span>
-          </div>
-        </div>
-      </div>
+      <div class="product-visual"><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/browser-extension-poster.jpg" aria-label="Animated demo: Sensitive prompts stopped in the browser"><source src="assets/videos/browser-extension.mp4" type="video/mp4"></video></div>
     </div>
-
     <div class="wrap">
       <ul class="proof-strip" aria-label="What ComplyMesh is, in facts">
-        <li><strong>Browser + gateway</strong><span>One policy, two enforcement surfaces</span></li>
+        <li><strong>Browser + gateway</strong><span>One policy, two surfaces</span></li>
         <li><strong>Hash-chained audit</strong><span>Every decision, tamper-evident</span></li>
-        <li><strong>Local-first</strong><span>No external URL lookups, data stays put</span></li>
-        <li><strong>Country validation packs</strong><span>US HIPAA, EU AI Act, India financial</span></li>
+        <li><strong>Local-first</strong><span>No external lookups</span></li>
+        <li><strong>Country packs</strong><span>US HIPAA, EU AI Act, India financial</span></li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ WHY NOW ============ -->
-  <section class="section" id="why" aria-labelledby="why-title">
+  <section class="section" aria-labelledby="features-title">
     <div class="wrap">
-      <h2 class="reveal" id="why-title">Policies in PDFs do not stop prompts.<br>And AI answers can carry the phish.</h2>
-      <p class="lead reveal">Employees paste sensitive data into AI tools before compliance ever sees it. AI responses, pasted documents, and shared chats hand back links nobody vetted. Acceptable-use policies describe what should happen; neither they nor after-the-fact training prove what actually happened at runtime. Regulators and customers are starting to ask for evidence: which AI services were used, which policy applied, what was stopped, and who approved an exception.</p>
-
-      <div class="scenario-grid">
-        <article class="scenario reveal">
-          <div class="scenario-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div>
-          <h3>“Summarize this member record”</h3>
-          <p class="scenario-who">An employee pastes a member record, a claim note, or a credential into a chatbot to save ten minutes.</p>
-          <div class="versus">
-            <div class="versus-bad"><span>Without</span><p>The SSN, card number, or health detail reaches a third-party provider. You find out in an exam, if ever.</p></div>
-            <div class="versus-good"><span>With ComplyMesh</span><p>The prompt is blocked or redacted in the browser, the employee sees why, and the decision is logged as evidence.</p></div>
-          </div>
+      <h2 class="reveal" id="features-title">See each feature work.</h2>
+      <p class="lead reveal">Six short demos. No paragraphs to decode.</p>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-browser-extension.html" aria-label="Browser extension: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/browser-extension-poster.jpg" aria-label="Animated demo: Sensitive prompts stopped in the browser"><source src="assets/videos/browser-extension.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-browser-extension.html">Browser extension</a></h3>
+          <p>Allow, warn, block or redact before the provider sees the prompt.</p>
+          <a class="card-link" href="feature-browser-extension.html">See it in action</a>
         </article>
-
-        <article class="scenario reveal">
-          <div class="scenario-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 1 0-6-6l-1.5 1.5"/><path d="M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 1 0 6 6L12.5 17.5"/></svg></div>
-          <h3>“Verify your account here”</h3>
-          <p class="scenario-who">An AI answer, a pasted email, or a shared chat links to <code>paypa1-secure-login…</code> or hides the real host behind a <code>paypal.com@…</code> trick.</p>
-          <div class="versus">
-            <div class="versus-bad"><span>Without</span><p>One click, a convincing login page, and a harvested password. Awareness training rarely survives a busy afternoon.</p></div>
-            <div class="versus-good"><span>With ComplyMesh</span><p>The click is stopped, the real destination and the reasons are shown, and proceeding takes a deliberate, audit-logged override.</p></div>
-          </div>
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-malicious-links.html" aria-label="Malicious-link protection: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/malicious-links-poster.jpg" aria-label="Animated demo: Bad links stop at the click"><source src="assets/videos/malicious-links.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-malicious-links.html">Malicious-link protection</a></h3>
+          <p>Lookalike domains are blocked with the real destination shown.</p>
+          <a class="card-link" href="feature-malicious-links.html">See it in action</a>
         </article>
-
-        <article class="scenario reveal">
-          <div class="scenario-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L21 21"/></svg></div>
-          <h3>“What did AI touch last quarter?”</h3>
-          <p class="scenario-who">An examiner, auditor, or customer security review asks what AI services saw, which policy applied, and what was stopped.</p>
-          <div class="versus">
-            <div class="versus-bad"><span>Without</span><p>Weeks of screenshots, interviews, and spreadsheet archaeology that still cannot prove a negative.</p></div>
-            <div class="versus-good"><span>With ComplyMesh</span><p>A hash-chained decision log answers directly: service, policy version, action taken, and whether anyone forced an override.</p></div>
-          </div>
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-ai-gateway.html" aria-label="AI gateway: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/ai-gateway-poster.jpg" aria-label="Animated demo: One policy for apps and APIs"><source src="assets/videos/ai-gateway.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-ai-gateway.html">AI gateway</a></h3>
+          <p>The same rules for applications, IDEs, CLIs and APIs.</p>
+          <a class="card-link" href="feature-ai-gateway.html">See it in action</a>
         </article>
-      </div>
-
-      <div class="awareness-band reveal">
-        <h3>Awareness works when it arrives at the moment of risk.</h3>
-        <p>Annual training tells people to be careful. ComplyMesh teaches in context: the exact prompt, the exact link, the exact reason, at the second it matters, with a safe default and an honest record. That is security awareness people actually experience, and evidence you can show.</p>
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-policy-packs.html" aria-label="Policy packs: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/policy-packs-poster.jpg" aria-label="Animated demo: Local rules, switched on per team"><source src="assets/videos/policy-packs.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-policy-packs.html">Policy packs</a></h3>
+          <p>US HIPAA, EU AI Act and India financial packs, enabled per team.</p>
+          <a class="card-link" href="feature-policy-packs.html">See it in action</a>
+        </article>
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-audit-evidence.html" aria-label="Audit evidence: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/audit-evidence-poster.jpg" aria-label="Animated demo: Every decision becomes evidence"><source src="assets/videos/audit-evidence.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-audit-evidence.html">Audit evidence</a></h3>
+          <p>A hash-chained log of every allow, warn, block and override.</p>
+          <a class="card-link" href="feature-audit-evidence.html">See it in action</a>
+        </article>
+        <article class="feature-card reveal">
+          <a class="feature-card-media" href="feature-local-first.html" aria-label="Local-first privacy: watch the demo and read more"><video class="feature-video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/local-first-poster.jpg" aria-label="Animated demo: Detection runs where the data is"><source src="assets/videos/local-first.mp4" type="video/mp4"></video></a>
+          <h3><a href="feature-local-first.html">Local-first privacy</a></h3>
+          <p>No external URL lookups. No prompt telemetry to a vendor cloud.</p>
+          <a class="card-link" href="feature-local-first.html">See it in action</a>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ THREAT DATA ============ -->
-  <section class="section stats-section" id="threats" aria-labelledby="threats-title">
+  <section class="section stats-section" aria-labelledby="threats-title">
     <div class="wrap">
-      <h2 class="reveal" id="threats-title">The attack surface moved to people, prompts, and links.</h2>
-      <p class="lead reveal">The latest industry data points the same way: phishing volume is climbing again, most breaches still involve a human action, and AI is making impersonation cheaper and faster. That is exactly the moment ComplyMesh is built for.</p>
-
+      <h2 class="reveal" id="threats-title">Why now: prompts and links are the attack surface.</h2>
       <div class="kpi-grid">
-        <article class="kpi reveal"><strong>1.24M</strong><span>phishing attacks observed in Q3 2026 alone</span><small>APWG, Q3 2026</small></article>
+        <article class="kpi reveal"><strong>1.24M</strong><span>phishing attacks in Q3 2026 alone</span><small>APWG, Q3 2026</small></article>
         <article class="kpi reveal"><strong>62%</strong><span>of breaches involved the human element</span><small>Verizon DBIR 2026</small></article>
         <article class="kpi reveal"><strong>$4.99M</strong><span>global average cost of a data breach</span><small>IBM Cost of a Data Breach 2026</small></article>
         <article class="kpi reveal"><strong>+56%</strong><span>increase in AI-driven attacks year over year</span><small>IBM Cost of a Data Breach 2026</small></article>
       </div>
-
-      <div class="chart-grid">
-        <figure class="chart-card reveal" aria-labelledby="apwg-chart-title">
-          <figcaption><h3 id="apwg-chart-title">Phishing attacks are rising again</h3><p>Unique phishing attacks observed per quarter</p></figcaption>
-          <div class="bar-chart" role="img" aria-label="Bar chart: phishing attacks rose from 853,244 in Q4 2025 to 971,181 in Q1 2026, 1,069,681 in Q2 2026, and 1,241,471 in Q3 2026.">
-            <div class="bar-row"><span>Q4 2025</span><div class="bar-track"><i style="--w:69%"></i></div><strong>853k</strong></div>
-            <div class="bar-row"><span>Q1 2026</span><div class="bar-track"><i style="--w:78%"></i></div><strong>971k</strong></div>
-            <div class="bar-row"><span>Q2 2026</span><div class="bar-track"><i style="--w:86%"></i></div><strong>1.07M</strong></div>
-            <div class="bar-row bar-row-hot"><span>Q3 2026</span><div class="bar-track"><i style="--w:100%"></i></div><strong>1.24M</strong></div>
-          </div>
-          <p class="chart-note">Q3 2026 was APWG’s highest quarterly total in more than two years; August 2026 alone saw 448,527 attacks.</p>
-        </figure>
-
-        <figure class="chart-card reveal" aria-labelledby="dbir-chart-title">
-          <figcaption><h3 id="dbir-chart-title">How breaches start</h3><p>Share of breaches by initial access vector, 2026</p></figcaption>
-          <div class="bar-chart" role="img" aria-label="Bar chart: vulnerability exploitation 31 percent, phishing 16 percent, credential abuse 13 percent, and pretexting 6 percent of breaches.">
-            <div class="bar-row"><span>Vuln. exploit</span><div class="bar-track"><i style="--w:100%"></i></div><strong>31%</strong></div>
-            <div class="bar-row bar-row-hot"><span>Phishing</span><div class="bar-track"><i style="--w:52%"></i></div><strong>16%</strong></div>
-            <div class="bar-row"><span>Credential abuse</span><div class="bar-track"><i style="--w:42%"></i></div><strong>13%</strong></div>
-            <div class="bar-row"><span>Pretexting</span><div class="bar-track"><i style="--w:19%"></i></div><strong>6%</strong></div>
-          </div>
-          <div class="donut-wrap">
-            <div class="donut" role="img" aria-label="Donut chart showing 62 percent of breaches involved the human element"><strong>62%</strong></div>
-            <p><strong>Human element</strong><br>present in nearly two of three breaches. Training alone is not a control; the warning has to arrive at the click and the prompt.</p>
-          </div>
-        </figure>
-      </div>
-
-      <p class="source-line reveal">Sources: <a href="https://docs.apwg.org/reports/apwg_trends_report_q3_2026.pdf" rel="noopener">APWG Phishing Activity Trends, Q3 2026</a>, <a href="https://www.verizon.com/business/resources/Tc1/reports/2026-dbir-data-breach-investigations-report.pdf" rel="noopener">Verizon DBIR 2026</a>, <a href="https://www.ibm.com/think/x-force/2026-cost-of-a-data-breach-ai-adversaries-enterprise-risk" rel="noopener">IBM Cost of a Data Breach 2026</a>. IBM also found AI-driven breaches added about $1M per breach on average.</p>
-    </div>
-  </section>
-
-  <!-- ============ COUNTRY VALIDATIONS ============ -->
-  <section class="section section-tint" id="validations" aria-labelledby="validations-title">
-    <div class="wrap">
-      <h2 class="reveal" id="validations-title">One core. Local rules switched on per team.</h2>
-      <p class="lead reveal">ComplyMesh ships validation packs that tighten the base policy for a jurisdiction or sector. In the gateway, a pack is enabled per API key; an unknown pack name is a hard error, never a silent fallback. Packs can only tighten rules, not weaken them.</p>
-
-      <div class="pack-grid">
-        <article class="pack reveal">
-          <div class="pack-head"><span class="pack-region">United States</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
-          <h3>HIPAA healthcare pack</h3>
-          <p>For teams handling protected health information in AI workflows.</p>
-          <ul class="check-list">
-            <li>Health data redacted, never forwarded in the clear</li>
-            <li>Medical record numbers blocked</li>
-            <li>PHI terms such as diagnosis and discharge summary redacted</li>
-          </ul>
-          <div class="pack-tags"><span>HIPAA</span><span>PHI</span><span>MRN block</span></div>
-        </article>
-
-        <article class="pack reveal">
-          <div class="pack-head"><span class="pack-region">European Union</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
-          <h3>EU AI Act pack</h3>
-          <p>For high-risk AI use where biometric and workplace screening content needs a hard stop.</p>
-          <ul class="check-list">
-            <li>Biometric identification content blocked</li>
-            <li>Employment screening and worker monitoring warned</li>
-            <li>Personal data warned by default</li>
-          </ul>
-          <div class="pack-tags"><span>EU AI Act</span><span>GDPR-aware</span><span>Biometric block</span></div>
-        </article>
-
-        <article class="pack reveal">
-          <div class="pack-head"><span class="pack-region">India</span><span class="pack-on"><i aria-hidden="true"></i>Enabled</span></div>
-          <h3>Financial-services pack</h3>
-          <p>For regulated financial workflows aligned to Indian market expectations.</p>
-          <ul class="check-list">
-            <li>Financial data redacted before it reaches a provider</li>
-            <li>IBAN and bank-account identifiers blocked</li>
-            <li>Card security codes blocked</li>
-          </ul>
-          <div class="pack-tags"><span>RBI</span><span>SEBI</span><span>PCI DSS</span></div>
-        </article>
-      </div>
-      <p class="pack-note reveal">Need another country or sector? The same pack mechanism encodes your regulatory scope as a custom module, with the same audit evidence for every decision.</p>
-    </div>
-  </section>
-
-  <!-- ============ DEMO ============ -->
-  <section class="section section-dark" id="demo" aria-labelledby="demo-title">
-    <div class="wrap">
-      <h2 class="reveal" id="demo-title">Try the enforcement moment, live.</h2>
-      <p class="lead lead-light reveal">Pick a scenario, switch the country validation pack, and see the verdict, risk score, reasons, and audit entry ComplyMesh would produce. Everything runs locally in your browser: nothing is sent anywhere and no link is opened. Simplified demo, not a guarantee that every malicious link is caught.</p>
-
-      <div class="demo-grid">
-        <div class="demo-card reveal">
-          <h3>Malicious-link check</h3>
-          <div class="preset-row" role="group" aria-label="Example URLs">
-            <button type="button" class="preset" data-url="https://paypal.com@evil-example.test/login">paypal.com@evil-example.test</button>
-            <button type="button" class="preset" data-url="https://paypa1-secure-login.example.xyz/verify">paypa1-secure-login…</button>
-            <button type="button" class="preset" data-url="https://github.com/login">github.com/login</button>
-            <button type="button" class="preset" data-url="https://bit.ly/3xAmple">bit.ly short link</button>
-            <button type="button" class="preset" data-url="http://185.220.10.4/login">raw IP login</button>
-            <button type="button" class="preset" data-url="https://secure-update.example.com/invoice.pdf.exe">invoice.pdf.exe</button>
-          </div>
-          <label class="demo-label" for="url-input">Or paste a URL to assess</label>
-          <div class="demo-input-row">
-            <input id="url-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://example.com/login">
-            <button type="button" class="btn btn-primary" id="url-check">Check link</button>
-          </div>
-          <div class="verdict" id="url-verdict" aria-live="polite">
-            <p class="verdict-empty">Choose an example above to see an allow, warn, or block verdict with reasons.</p>
-          </div>
-          <noscript><p class="noscript-note">The interactive checker needs JavaScript. The examples above are the kinds of URLs ComplyMesh blocks, warns on, or allows, with reasons shown in the product.</p></noscript>
-        </div>
-
-        <div class="demo-card reveal">
-          <h3>Prompt scan with country validations</h3>
-          <p class="demo-copy">Choose a validation pack, then scan a synthetic prompt. The enabled rules change with the pack, exactly as a gateway key would apply them. Please do not paste real personal data.</p>
-          <label class="demo-label" for="pack-select">Validation pack</label>
-          <select id="pack-select" class="demo-select">
-            <option value="us" selected>United States, HIPAA healthcare</option>
-            <option value="eu">European Union, EU AI Act</option>
-            <option value="in">India, financial services (RBI / SEBI)</option>
-            <option value="base">Base policy only</option>
-          </select>
-          <ul class="enabled-rules" id="enabled-rules" aria-label="Enabled validations"></ul>
-          <div class="preset-row" role="group" aria-label="Example prompts">
-            <button type="button" class="preset prompt-preset" data-pack="us">US: patient record</button>
-            <button type="button" class="preset prompt-preset" data-pack="eu">EU: biometric screening</button>
-            <button type="button" class="preset prompt-preset" data-pack="in">India: bank transfer</button>
-          </div>
-          <label class="demo-label" for="prompt-input">Synthetic prompt</label>
-          <textarea id="prompt-input" rows="4" spellcheck="false">Summarize the discharge summary for patient MRN: ABC123456, diagnosis diabetes, email jane.doe@example.com</textarea>
-          <div class="demo-input-row">
-            <button type="button" class="btn btn-primary" id="prompt-check">Scan prompt</button>
-            <button type="button" class="btn btn-ghost" id="demo-reset">Reset demo</button>
-          </div>
-          <div class="verdict" id="prompt-verdict" aria-live="polite">
-            <p class="verdict-empty">Scan the synthetic prompt to see what would be blocked, warned on, or redacted.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FEATURES ============ -->
-  <section class="section" id="features" aria-labelledby="features-title">
-    <div class="wrap">
-      <h2 class="reveal" id="features-title">One policy. Every surface where AI actually happens.</h2>
-      <p class="lead reveal">A standardized enforcement core, tailored with custom modules that encode your regulatory scope and internal policies as executable logic.</p>
-
-      <div class="bento">
-        <article class="feature feature-wide reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
-          <h3>Browser extension enforcement</h3>
-          <p>Watches prompts to major AI services and applies your rules in the moment: <strong>allow, warn, block, or redact</strong>, with an in-page alert that explains the decision before data reaches the provider. Where Manifest V3 can only observe a request, the event is logged honestly as <strong>would-block</strong>, never dressed up as a stop that did not happen.</p>
-          <ul class="tag-list"><li>Per-service rules</li><li>Per-category actions</li><li>Custom regex rules</li><li>In-page alerts</li></ul>
-        </article>
-
-        <article class="feature reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17V7a2 2 0 0 1 2-2h4v14H6a2 2 0 0 1-2-2zM20 17V7a2 2 0 0 0-2-2h-4v14h4a2 2 0 0 0 2-2z"/></svg></div>
-          <h3>AI gateway enforcement</h3>
-          <p>The same policy for applications, IDEs, CLIs, and APIs, so one rule set covers people and systems. Per-team API keys, budgets, and response scanning included.</p>
-        </article>
-
-        <article class="feature feature-accent reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 9l6 6M15 9l-6 6"/></svg></div>
-          <h3>Malicious-link protection</h3>
-          <p>Lookalike domains, <code>@</code>-trick URLs, IP hosts, punycode, dangerous schemes, and executable downloads are assessed locally. Blocked clicks show the real destination and the reasons. <strong>Proceed anyway</strong> is explicit and audit-logged; all-sites coverage is opt-in. Heuristics plus your lists, honestly not a guarantee.</p>
-        </article>
-
-        <article class="feature reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg></div>
-          <h3>Policy as code, country packs</h3>
-          <p>Your AI acceptable-use and data-handling policies become versioned enforcement modules. US HIPAA, EU AI Act, and India financial packs are enabled per team and can only tighten the base policy.</p>
-          <ul class="tag-list"><li>HIPAA</li><li>EU AI Act</li><li>RBI / SEBI</li><li>Custom modules</li></ul>
-        </article>
-
-        <article class="feature reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 14 0 7 7 0 0 0-14 0z"/><path d="M12 8v4l3 2"/></svg></div>
-          <h3>Hash-chained audit evidence</h3>
-          <p>Every allow, warn, block, redact, and forced override is written to a tamper-evident log. Exam answers become a report, not a scramble.</p>
-        </article>
-
-        <article class="feature reveal">
-          <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
-          <h3>Local-first privacy</h3>
-          <p>Detection runs where the data is. No external URL lookups, no prompt telemetry to a vendor cloud, and audit records keep hosts and hashes, not query secrets.</p>
-        </article>
-      </div>
-
-      <div class="agents reveal" aria-labelledby="agents-title">
-        <h3 id="agents-title">Five agents, one evidence trail</h3>
-        <div class="agent-row">
-          <div class="agent"><strong>DataGuard</strong><span>Data flows and sensitive-data hits</span></div>
-          <div class="agent"><strong>ModelAudit</strong><span>Per-service AI usage</span></div>
-          <div class="agent"><strong>AccessControl</strong><span>Per-site and per-team rules</span></div>
-          <div class="agent"><strong>AuditTrail</strong><span>Hash-chained, tamper-evident log</span></div>
-          <div class="agent"><strong>PolicySync</strong><span>One policy, synced everywhere</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ HOW ============ -->
-  <section class="section section-tint" id="how" aria-labelledby="how-title">
-    <div class="wrap">
-      <h2 class="reveal" id="how-title">How it works: encode, enforce, prove</h2>
-
-      <ol class="steps">
-        <li class="step reveal">
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Encode one real policy</h3>
-          <p>We take a policy you already have, such as AI acceptable use or data handling, and turn it into a custom enforcement module. A standardized core, tailored to your regulatory scope.</p>
-        </li>
-        <li class="step reveal">
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Enforce at runtime</h3>
-          <p>The extension and gateway decide before data reaches a provider, and before a malicious link opens. Users are informed in context; overrides are deliberate and recorded.</p>
-        </li>
-        <li class="step reveal">
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Prove it with evidence</h3>
-          <p>Weekly findings in plain language, plus an end-of-pilot evidence report. We time an evidence pull with you and compare it against audit preparation today.</p>
-        </li>
-      </ol>
-
-      <figure class="arch reveal" aria-labelledby="arch-caption">
-        <div class="arch-flow" aria-hidden="true">
-          <div class="arch-node"><strong>Browser extension</strong><span>Prompts, links, alerts</span></div>
-          <div class="arch-arrow">→</div>
-          <div class="arch-node arch-node-core"><strong>Policy engine</strong><span>Your rules as code</span></div>
-          <div class="arch-arrow">→</div>
-          <div class="arch-node"><strong>Audit evidence</strong><span>Hash-chained decisions</span></div>
-        </div>
-        <div class="arch-flow arch-flow-second" aria-hidden="true">
-          <div class="arch-node"><strong>AI gateway</strong><span>Apps, IDEs, APIs</span></div>
-          <div class="arch-arrow">→</div>
-          <div class="arch-node arch-node-decision"><strong>Allow, warn, block, redact</strong><span>Before the provider, before the click</span></div>
-          <div class="arch-arrow">→</div>
-          <div class="arch-node"><strong>Exam-ready report</strong><span>What AI touched, what was stopped</span></div>
-        </div>
-        <figcaption id="arch-caption">Two enforcement surfaces, one policy, one evidence trail. Data stays in your environment.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ============ PILOT ============ -->
-  <section class="section" id="pilot" aria-labelledby="pilot-title">
-    <div class="wrap">
-      <div class="pilot-card reveal">
-        <h2 id="pilot-title">Help prove runtime enforcement, in your environment.</h2>
-        <p class="lead">ComplyMesh is pre-pilot and connected to IEEE Innovation proposal #5462. We are opening a no-fee 90-day research pilot to two or three regulated organizations: insurance, banking, health benefits, and other sectors where AI evidence is becoming an exam question.</p>
-        <div class="pilot-grid">
-          <div>
-            <h3>What you get</h3>
-            <ul class="check-list">
-              <li>Both enforcement surfaces for one team or workflow</li>
-              <li>One of your policies encoded as a custom module</li>
-              <li>Weekly findings in plain language</li>
-              <li>A timed audit-evidence report at the end</li>
-            </ul>
-          </div>
-          <div>
-            <h3>What we ask</h3>
-            <ul class="check-list">
-              <li>A named sponsor in compliance, security, or AI governance</li>
-              <li>5 to 15 users, or one defined workflow</li>
-              <li>Two feedback calls across the 90 days</li>
-              <li>Quote permission at the end, anonymous by default</li>
-            </ul>
-          </div>
-          <div>
-            <h3>The terms, plainly</h3>
-            <ul class="check-list">
-              <li>No fee and no purchase obligation</li>
-              <li>Your data stays in your environment</li>
-              <li>Never used to train any model</li>
-              <li>Either side can exit anytime; your logs remain yours</li>
-            </ul>
-          </div>
-        </div>
-        <div class="pilot-cta">
-          <a class="btn btn-primary btn-large" href="https://www.linkedin.com/in/dhullipalla-sandeep" rel="noopener">Book a 20-minute call on LinkedIn</a>
-          <p>We will pick the team, the policy, and the success measures together.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOUNDER + FAQ ============ -->
-  <section class="section section-tint" id="founder" aria-labelledby="founder-title">
-    <div class="wrap founder-grid">
-      <div class="reveal">
-        <h2 id="founder-title">Built by an engineer who has lived the audit.</h2>
-        <p class="lead">Venkata Sandeep Dhullipalla is a Principal Engineer with 13+ years in regulated healthcare, energy, and IoT systems, an IEEE Senior Member based in Raleigh, North Carolina, and recipient of the IEEE ENCS 2026 Outstanding Research Achievement Award. A US provisional patent application (63/995,313) covers the inter-agent compliance protocol behind ComplyMesh.</p>
-        <ul class="tag-list tag-list-dark">
-          <li>Principal Engineer, 13+ years</li>
-          <li>IEEE Senior Member</li>
-          <li>IEEE ENCS 2026 Research Achievement Award</li>
-          <li>US provisional patent 63/995,313</li>
-          <li>Raleigh, NC</li>
-        </ul>
-      </div>
-
-      <div class="faq reveal" id="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Honest answers</h2>
-        <details>
-          <summary>Is ComplyMesh in production?</summary>
-          <p>No. It is pre-pilot and research-stage, with no customers yet. The 90-day pilot exists to prove runtime enforcement and evidence value with two or three regulated organizations.</p>
-        </details>
-        <details>
-          <summary>Does our data leave our environment?</summary>
-          <p>No. Detection is local-first: the extension assesses prompts and links in the browser with no external URL lookups, the gateway runs in your environment, and pilot data is never used to train any model.</p>
-        </details>
-        <details>
-          <summary>What does “would-block” mean?</summary>
-          <p>Some browser-observed requests cannot be stopped at the network layer under Manifest V3. Those decisions are logged honestly as would-block, annotated that the request was not stopped, instead of claiming a block that never happened.</p>
-        </details>
-        <details>
-          <summary>Can users override a malicious-link block?</summary>
-          <p>Yes, deliberately. The warning names the real destination and the reasons; “Proceed anyway” is a second, explicit action and is written to the audit log. In the gateway, an administrator can disable the override entirely.</p>
-        </details>
-        <details>
-          <summary>Does it guarantee catching every malicious link?</summary>
-          <p>No, and be wary of anyone who promises that. Detection is explainable heuristics plus your configurable block and allow lists. A clean-looking phishing domain or a compromised legitimate site can still pass, which is why warnings, overrides, and evidence matter.</p>
-        </details>
-        <details>
-          <summary>Which country-specific validations are enabled?</summary>
-          <p>The gateway ships three packs today: a US HIPAA healthcare pack, an EU AI Act pack, and an India financial-services pack aligned to RBI and SEBI expectations. A pack is enabled per API key and can only tighten the base policy. Other jurisdictions are encoded as custom modules during the pilot.</p>
-        </details>
-        <details>
-          <summary>What does the pilot cost?</summary>
-          <p>Nothing. No fee, no purchase obligation, exit anytime, and your logs remain yours.</p>
-        </details>
-      </div>
+      <p class="source-line reveal">Sources: <a href="https://docs.apwg.org/reports/apwg_trends_report_q3_2026.pdf" rel="noopener">APWG Q3 2026</a>, <a href="https://www.verizon.com/business/resources/Tc1/reports/2026-dbir-data-breach-investigations-report.pdf" rel="noopener">Verizon DBIR 2026</a>, <a href="https://www.ibm.com/think/x-force/2026-cost-of-a-data-breach-ai-adversaries-enterprise-risk" rel="noopener">IBM 2026</a>. Policies in PDFs do not stop prompts; the warning has to arrive at the moment of risk.</p>
     </div>
   </section>
 
   <section class="cta-band" aria-labelledby="cta-title">
     <div class="wrap cta-inner reveal">
       <h2 id="cta-title">Your next AI exam question is coming.<br>Answer it with evidence.</h2>
-      <a class="btn btn-light btn-large" href="https://www.linkedin.com/in/dhullipalla-sandeep" rel="noopener">Start with a 20-minute call</a>
+      <a class="btn btn-light btn-large" href="pilot.html">See the 90-day research pilot</a>
     </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
@@ -520,30 +142,24 @@
     <div>
       <p class="brand brand-footer">
         <span class="brand-mark"><img src="assets/logo-mark.png" alt="" width="256" height="295"></span>
-      <span class="brand-name">comply<em>mesh</em></span>
+        <span class="brand-name">comply<em>mesh</em></span>
       </p>
-      <p>Runtime AI compliance enforcement and audit evidence. Research-stage and pre-pilot, with no customers yet, and this page makes no claim otherwise.</p>
+      <p>Runtime AI compliance enforcement and audit evidence. Research-stage and pre-pilot, with no customers yet.</p>
     </div>
     <nav aria-label="Footer">
-      <a href="#why">Why now</a>
-      <a href="#threats">Threat data</a>
-      <a href="#validations">Validations</a>
-      <a href="#threats">Threat data</a>
-      <a href="#validations">Validations</a>
-      <a href="#demo">Live demo</a>
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#pilot">Research pilot</a>
-      <a href="#faq">FAQ</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="demo.html">Live demo</a>
+      <a href="pilot.html">Research pilot</a>
+      <a href="faq.html">FAQ</a>
     </nav>
     <div>
       <p>© <span id="year">2026</span> Venkata Sandeep Dhullipalla<br>Raleigh, NC</p>
       <p><a href="https://www.linkedin.com/in/dhullipalla-sandeep" rel="noopener">LinkedIn</a></p>
-      <p class="footer-note">No trackers on this page. The demo runs locally in your browser.</p>
+      <p class="footer-note">No trackers. The demo and videos run locally in your browser.</p>
     </div>
   </div>
 </footer>
-
-<script src="assets/app.js?v=20261227-2" defer></script>
+<script src="assets/app.js?v=20261228-1" defer></script>
 </body>
 </html>

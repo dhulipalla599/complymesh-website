@@ -419,3 +419,24 @@
   });
   renderEnabledRules();
 })();
+
+/* Feature demo videos: respect reduced motion, pause offscreen. */
+(function () {
+  'use strict';
+  if (typeof document === 'undefined') return;
+  var videos = document.querySelectorAll('video[autoplay]');
+  if (!videos.length) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    videos.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    return;
+  }
+  if ('IntersectionObserver' in window) {
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { var p = entry.target.play(); if (p && p.catch) p.catch(function () {}); }
+        else entry.target.pause();
+      });
+    }, { threshold: 0.25 });
+    videos.forEach(function (v) { vio.observe(v); });
+  }
+})();
