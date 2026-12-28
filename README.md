@@ -2,22 +2,22 @@
 
 Multi-page product site (rebuilt Dec 28, 2026 from the single-page version,
 which was too text-heavy): a lean homepage, a features index, one page per
-feature with an animated demo video, how-it-works, a live local demo, the
-research pilot, and an FAQ.
+feature with an animated demo video, how-it-works, a live local demo, a get-started page,
+and an FAQ.
 
 Pages: `index.html`, `features.html`, `feature-browser-extension.html`,
 `feature-malicious-links.html`, `feature-ai-gateway.html`,
 `feature-policy-packs.html` (country validations; `validations.html`
 redirects here), `feature-audit-evidence.html`, `feature-local-first.html`,
-`how-it-works.html`, `demo.html`, `pilot.html`, `faq.html`.
+`how-it-works.html`, `demo.html`, `get-started.html`, `faq.html`.
 
-Each feature has an 8-second muted animated demo video in
+Each feature has a 14-second animated human-character story video in
 `assets/videos/` (MP4 + poster JPG), generated programmatically with
 `tools/build_videos.py` (PIL frames piped to ffmpeg). Videos autoplay muted
 and loop, pause offscreen, and respect `prefers-reduced-motion` (controls
 shown instead). Synthetic data only.
 
-Truthful pre-pilot positioning throughout: no customers claimed, no invented
+Product positioning: no invented
 metrics, would-block and heuristic-detection limits stated on each feature
 page, forced link override described as explicit and audit-logged. Threat
 stats cite APWG, Verizon DBIR, and IBM.

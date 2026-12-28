@@ -312,14 +312,14 @@ code{font-family:var(--mono);font-size:.92em;background:var(--tone-1);padding:.0
 .arch figcaption{text-align:center;color:var(--tone-53);font-size:14.5px;margin-top:24px}
 
 /* Pilot */
-.pilot-card{border:1px solid var(--line);border-radius:26px;padding:52px;box-shadow:var(--shadow);background:radial-gradient(700px 320px at 100% 0%,var(--tone-75),transparent 60%),var(--tone-2)}
-.pilot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:40px}
-.pilot-grid h3{margin-bottom:16px}
+.start-card{border:1px solid var(--line);border-radius:26px;padding:52px;box-shadow:var(--shadow);background:radial-gradient(700px 320px at 100% 0%,var(--tone-75),transparent 60%),var(--tone-2)}
+.start-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:40px}
+.start-grid h3{margin-bottom:16px}
 .check-list{list-style:none;padding:0;margin:0;display:grid;gap:12px;color:var(--muted);font-size:15.5px}
 .check-list li{padding-left:30px;position:relative}
 .check-list li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--good-bg);color:var(--good);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
-.pilot-cta{margin-top:42px;padding-top:34px;border-top:1px solid var(--line);display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.pilot-cta p{color:var(--muted)}
+.start-cta{margin-top:42px;padding-top:34px;border-top:1px solid var(--line);display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.start-cta p{color:var(--muted)}
 
 /* Founder + FAQ */
 .founder-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
@@ -352,7 +352,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--tone-1);padding:.0
 @media(max-width:1020px){
   .hero-grid{grid-template-columns:1fr;gap:48px}
   .product-visual{max-width:640px}
-  .scenario-grid,.steps,.pilot-grid{grid-template-columns:1fr}
+  .scenario-grid,.steps,.start-grid{grid-template-columns:1fr}
   .bento{grid-template-columns:1fr 1fr}
   .feature-wide{grid-column:span 2}
   .agent-row{grid-template-columns:repeat(3,1fr)}
@@ -375,7 +375,7 @@ code{font-family:var(--mono);font-size:.92em;background:var(--tone-1);padding:.0
   .arch{padding:26px 20px}
   .arch-flow{grid-template-columns:1fr;gap:10px}
   .arch-arrow{justify-content:center;transform:rotate(90deg)}
-  .pilot-card{padding:34px 24px}
+  .start-card{padding:34px 24px}
   .footer-grid{grid-template-columns:minmax(0,1fr);gap:34px}
   .demo-input-row{flex-direction:column}
   .demo-input-row .btn{width:100%}
@@ -589,7 +589,7 @@ body{background:var(--console-paper)}
 .window,.demo-card,.kpi,.arch{background:var(--console-panel);border:1px solid var(--console-rule);
   border-radius:10px;box-shadow:none}
 .product-bar,.window-foot{border-color:var(--console-rule)}
-.scenario,.feature,.step,.pack,.chart-card,.agent,.faq details,.pilot-card{
+.scenario,.feature,.step,.pack,.chart-card,.agent,.faq details,.start-card{
   border:1px solid var(--console-line);border-radius:10px;box-shadow:none}
 .scenario:hover,.feature:hover,.step:hover,.pack:hover,.chart-card:hover{box-shadow:none}
 .preset,.demo-select,.demo-input-row input,.demo-card textarea{border-radius:6px}
